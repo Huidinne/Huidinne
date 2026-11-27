@@ -102,20 +102,6 @@ Mình luôn đam mê việc biến những dòng code khô khan thành các sả
 
 <br>
 
----
-
-## 🎧 Đang nghe gì lúc code?
-
-<div align="center">
-  <a href="https://open.spotify.com/">
-    <img src="https://spotify-github-profile.vercel.app/api/view?uid=spotify&cover_image=true&theme=novathem&show_offline=true&background_color=ffffff&interchange=false&bar_color_cover=false&bar_color=87CEEB" alt="Spotify Listening" />
-  </a>
-</div>
-
-<br>
-
----
-
 ## 🔥 Dự án nổi bật (Featured Projects)
 
 <div align="center">
@@ -138,21 +124,6 @@ Mình luôn đam mê việc biến những dòng code khô khan thành các sả
 <br>
 
 ---
-
-## 🏆 Cúp vinh danh GitHub (Trophies)
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Huidinne&theme=pastel&column=-1&no-frame=true" />
-</p>
-<br>
-
-## 📊 Thống kê hoạt động (GitHub Stats)
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Huidinne&theme=pastel&hide_border=true" alt="GitHub Streak" />
-</div>
-<br>
-<br>
-
 ## 📈 Biểu đồ Đóng góp (Activity Graph)
 
 <div align="center">

@@ -108,16 +108,8 @@ Mình luôn đam mê việc biến những dòng code khô khan thành các sả
   <a href="https://github.com/Huidinne/Project-AI-Travel-Planner">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Huidinne&repo=Huidinne&theme=pastel&hide_border=true" alt="Project 1" />
   </a>
-  <a href="https://github.com/Huidinne">
+  <a href="https://github.com/Huidinne/Hotel-Booking-System_HBS">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Huidinne&repo=Huidinne&theme=pastel&hide_border=true" alt="Project 2" />
-  </a>
-</div>
-<div align="center">
-  <a href="https://github.com/Huidinne">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Huidinne&repo=Huidinne&theme=pastel&hide_border=true" alt="Project 3" />
-  </a>
-  <a href="https://github.com/Huidinne">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Huidinne&repo=Huidinne&theme=pastel&hide_border=true" alt="Project 4" />
   </a>
 </div>
 

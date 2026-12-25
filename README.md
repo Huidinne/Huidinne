@@ -1,7 +1,7 @@
 <!-- File này do profile/render.mjs tạo ra. Muốn sửa nội dung thì sửa profile/config.json. -->
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="QUANG HUY. Business Analyst tương lai, đi lên từ lập trình. Hưng Yên, Việt Nam"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="QUANG HUY. Đang tập làm Business Analyst, đi lên từ lập trình. Hưng Yên, Việt Nam"></picture>
 </p>
 
 <p align="center">

@@ -1,0 +1,143 @@
+{
+  "username": "Huidinne",
+  "name": "QUANG HUY",
+  "role": "Business Analyst tương lai, đi lên từ lập trình",
+  "location": "Hưng Yên, Việt Nam",
+  "photo": "avatar.png",
+  "about": [
+    {
+      "message": "Đang làm WeVu, app lên kế hoạch đi chơi cho nhóm bạn",
+      "date": "hôm nay"
+    },
+    {
+      "message": "Đang học phân tích nghiệp vụ: yêu cầu, use case, SRS",
+      "date": "tuần này"
+    },
+    {
+      "message": "Làm hệ thống đặt phòng khách sạn bằng Java",
+      "date": "tháng trước"
+    },
+    {
+      "message": "Viết dòng code đầu tiên",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "TypeScript",
+    "C",
+    "C++",
+    "Java",
+    "React",
+    "Next.js",
+    "Tailwind CSS",
+    "Bootstrap",
+    "Vite",
+    "Node.js",
+    "Express",
+    "Spring Boot",
+    "MySQL",
+    "MongoDB",
+    "Git",
+    "GitHub",
+    "Docker",
+    "Kubernetes",
+    "AWS",
+    "Figma",
+    "Postman"
+  ],
+  "projects": [
+    {
+      "name": "WeVu",
+      "url": "https://github.com/Huidinne/wevu",
+      "description": "Sổ tay chuyến đi cho nhóm bạn: lên lịch trình, ghi chi phí chung và chia tiền ai trả ai.",
+      "language": "Java",
+      "tags": [
+        "Spring Boot",
+        "MongoDB",
+        "React"
+      ]
+    },
+    {
+      "name": "SRS Quản lý nhà hàng",
+      "url": "https://github.com/Huidinne/Dinh-Quang-Huy_-System-analysis-and-design_Project",
+      "description": "Tài liệu đặc tả yêu cầu cho hệ thống nối liền phục vụ, bếp và thu ngân.",
+      "language": null,
+      "tags": [
+        "SRS",
+        "UML",
+        "Phân tích"
+      ]
+    },
+    {
+      "name": "Hotel Booking System",
+      "url": "https://github.com/Huidinne/Hotel-Booking-System_HBS",
+      "description": "Đặt phòng khách sạn: giữ chỗ 15 phút, đặt cọc qua VNPay, có trang lễ tân và quản trị.",
+      "language": "Java",
+      "tags": [
+        "Spring Boot",
+        "React",
+        "VNPay"
+      ]
+    },
+    {
+      "name": "Web đặt vé xem phim",
+      "url": "https://github.com/Huidinne/Java-Web-Application_Project",
+      "description": "Quản lý phim, suất chiếu, ghế và vé, có trang riêng cho khách, nhân viên và quản trị.",
+      "language": "Java",
+      "tags": [
+        "Spring Boot",
+        "Thymeleaf",
+        "MySQL"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/nclnl_/"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Huidinne"
+    },
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/huy.inh.434732/"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:quanghuy432006@gmail.com"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FAF5EE",
+      "border": "#E4D6C5",
+      "text": "#24170D",
+      "muted": "#75614F",
+      "squares": [
+        "#EFE4D6",
+        "#DFC4A3",
+        "#BF9163",
+        "#8B5A2B",
+        "#54320F"
+      ]
+    },
+    "dark": {
+      "card": "#15100B",
+      "border": "#33271B",
+      "text": "#FAF5EE",
+      "muted": "#AA9682",
+      "squares": [
+        "#261C13",
+        "#523619",
+        "#855628",
+        "#BA8145",
+        "#EBBE85"
+      ]
+    }
+  }
+}

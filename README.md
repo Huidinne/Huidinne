@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Số liệu GitHub: Commit 1.179, PR 24, Issue 0, Sao 2, Repo 579"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Ngôn ngữ: Java 53%, JavaScript 18%, HTML 10%, TypeScript 10%, CSS 5%, C 2%, C++ 1%, Khác 1%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Số liệu GitHub: Commit 1.211, PR 24, Issue 0, Sao 2, Repo 583"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Ngôn ngữ: Java 52%, JavaScript 19%, HTML 10%, TypeScript 9%, CSS 6%, C 2%, C++ 1%, Khác 1%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Hoạt động trong năm: 803 đóng góp, chuỗi hiện tại 0 ngày, chuỗi dài nhất 6 ngày (11/01/2026 - 16/01/2026)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Hoạt động trong năm: 831 đóng góp, chuỗi hiện tại 2 ngày, chuỗi dài nhất 6 ngày (11/01/2026 - 16/01/2026)"></picture>
 </p>
 
 <p align="center">
